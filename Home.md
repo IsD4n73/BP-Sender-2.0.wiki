@@ -1,5 +1,3 @@
-# 3EM ENGINEERING
-
 Invia email ad una mail list con allegati, corpo della mail in html, oggetto personalizzato.
 
 ***
