@@ -1,7 +1,7 @@
 # Requisiti
 
 * Python
-Scaricare python da https://www.python.org/downloads/
+Scaricare python da https://www.python.org/downloads/release/python-3118/
 
 Aprire il file e selezionare le due opzioni in basso e cliccare installa
 
