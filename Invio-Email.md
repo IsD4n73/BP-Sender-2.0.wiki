@@ -10,4 +10,11 @@ Aprire il file e selezionare le due opzioni in basso e cliccare installa
 * Tesseract
 Scaricare tesseract da https://github.com/UB-Mannheim/tesseract/wiki
 
+Proseguire con l'installazione
 
+Aggiungere la cartella `C:\Program Files\Tesseract-OCR` alle variabili d'ambiente
+
+Aprire il terminale ed eseguire:
+
+- `pip install pytesseract`
+- `pip install Pillow`
