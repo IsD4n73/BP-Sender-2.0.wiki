@@ -1,1 +1,13 @@
-Invio Email 
+# Requisiti
+
+* Python
+Scaricare python da https://www.python.org/downloads/
+
+Aprire il file e selezionare le due opzioni in basso e cliccare installa
+
+![image](https://github.com/IsD4n73/BP-Sender-2.0/assets/68009431/bd7b3ae1-a151-451f-b166-e1b3cf9c6749)
+
+* Tesseract
+Scaricare tesseract da https://github.com/UB-Mannheim/tesseract/wiki
+
+
